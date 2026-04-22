@@ -6,7 +6,7 @@
 (use-modules (gnu) (gnu system nss))
 (use-service-modules desktop xorg networking)
 (use-package-modules bootloaders wm text-editors fonts python-xyz terminals version-control
-		     lxde ncurses gnuzilla xdisorg admin xorg compton
+		     ncurses gnuzilla xdisorg admin xorg compton lxde
 		     )
 
 (operating-system
